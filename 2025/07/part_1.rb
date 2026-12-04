@@ -45,16 +45,6 @@ class Solution
   end
 end
 
-class Vector
-  def x
-    self[0]
-  end
-
-  def y
-    self[1]
-  end
-end
-
 solve example: EXAMPLE_RESULT do |input|
   Solution.new(input:).result
 end
